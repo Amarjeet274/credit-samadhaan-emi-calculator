@@ -1,0 +1,90 @@
+
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
+
+button,
+input,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible,
+a:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.loan-slider {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 7px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.loan-slider::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  background: #1e40af;
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px #1e40af;
+  cursor: grab;
+}
+
+.loan-slider::-moz-range-thumb {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #1e40af;
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px #1e40af;
+  cursor: grab;
+}
+
+.loan-slider:active::-webkit-slider-thumb {
+  cursor: grabbing;
+}
+
+::selection {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
